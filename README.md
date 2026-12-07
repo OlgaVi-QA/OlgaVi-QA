@@ -52,6 +52,7 @@ ___
 ___
 ### 🎓 Артефакты, созданные мной в процессе обучения:
 
++ [My first API Autotest](https://github.com/OlgaVi-QA/api-autotests-start.git)
 + [My first UI Autotest](https://github.com/OlgaVi-QA/ui-autotests-start)
 + [Ubuntu Commands](https://github.com/OlgaVi-QA/Ubuntu-Commands/blob/main/README.md)
 + [VPS Commands](https://github.com/OlgaVi-QA/VPS-Commands/blob/main/README.md)
