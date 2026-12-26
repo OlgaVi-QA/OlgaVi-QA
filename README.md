@@ -15,7 +15,7 @@ Manual QA Engineer, в профессии с 2023 года, в том числе
 + Открытый курс QA Road (Telegram-канал)
 + Курс повышения квалификации на базе учебного центра “Промбезопасность”
 
-📄 __[Моё резюме](software_engineer_cv.pdf)__
+📄 __[Моё резюме](Olga_Zhuravleva_QA_Engineer.pdf)__
 
 📇 __[Мои удостоверения и сертификаты](https://github.com/OlgaVi-QA/Certificates/blob/main/README.md)__
 
